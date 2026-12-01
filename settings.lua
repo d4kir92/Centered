@@ -105,8 +105,9 @@ function Centered:InitSettings()
 		["name"] = "Centered",
 		["icon"] = Centered:GetAddonIcon(),
 		["dbtab"] = D4CEN,
-		["vTT"] = {{format("|T%s:16:16:0:0|t Centered", Centered:GetAddonIcon()),"v" .. Centered:GetVersion()}, {Centered:Trans("LID_LEFTCLICK"), Centered:Trans("LID_OPENSETTINGS")}, {Centered:Trans("LID_SHIFTRIGHTCLICK"), Centered:Trans("LID_HIDEMINIMAPBUTTON")}},
+		["vTT"] = {{format("|T%s:16:16:0:0|t Centered", Centered:GetAddonIcon()),"v" .. Centered:GetVersion()}, {Centered:Trans("LID_LEFTCLICK"), Centered:Trans("LID_OPENSETTINGS")}, {Centered:Trans("LID_RIGHTCLICK"), Centered:Trans("LID_OPENSETTINGS")}, {Centered:Trans("LID_SHIFTRIGHTCLICK"), Centered:Trans("LID_HIDEMINIMAPBUTTON")}},
 		["funcL"] = function() Centered:ToggleSettings() end,
+		["funcR"] = function() Centered:ToggleSettings() end,
 		["funcSR"] = function()
 			Centered:SV(D4CEN, "MMBTN", false)
 			Centered:MSG("Minimap Button is now hidden.")
