@@ -86,6 +86,7 @@ function Centered:InitSettings()
 
 	censet:SuspendLayout()
 	censet:AddSearch()
+	censet:AddDiscordFooter("https://discord.gg/Ja7AVgUUNb")
 	AddCategory("GENERAL")
 	AddCheckbox("MMBTN", "MMBTN", Centered:GetWoWBuild() ~= "RETAIL", function(value)
 		if value then
